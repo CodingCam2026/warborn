@@ -1,0 +1,522 @@
+{
+    "harry_potter_faction": [
+        {
+            "name": "Test Character 01",
+            "power": 11,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 01 (melee).",
+            "image": "assets/cards/harry_potter.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 02",
+            "power": 14,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 02 (range).",
+            "image": "assets/cards/albus_dumbledore.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 03",
+            "power": 14,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 03 (siege).",
+            "image": "assets/cards/lord_voldemort.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 04",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 04 (siege).",
+            "image": "assets/cards/severus_snape.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 05",
+            "power": 5,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 05 (range).",
+            "image": "assets/cards/hermione_granger.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 06",
+            "power": 3,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 06 (melee).",
+            "image": "assets/cards/ron_weasley.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 07",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 07 (range).",
+            "image": "assets/cards/bellatrix_lestrange.png",
+            "row": "range"
+        }
+    ],
+    "mythology_faction": [
+        {
+            "name": "Test Character 08",
+            "power": 15,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 08 (range).",
+            "image": "assets/cards/zeus.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 09",
+            "power": 12,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 09 (siege).",
+            "image": "assets/cards/dragon.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 10",
+            "power": 12,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 10 (siege).",
+            "image": "assets/cards/kraken.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 11",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 11 (range).",
+            "image": "assets/cards/medusa.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 12",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 12 (melee).",
+            "image": "assets/cards/minotaur.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 13",
+            "power": 2,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 13 (range).",
+            "image": "assets/cards/pixie.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 14",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 14 (melee).",
+            "image": "assets/cards/unicorn.png",
+            "row": "melee"
+        }
+    ],
+    "halo_faction": [
+        {
+            "name": "Test Character 15",
+            "power": 15,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 15 (range).",
+            "image": "assets/cards/master_chief.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 16",
+            "power": 13,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 16 (melee).",
+            "image": "assets/cards/the_arbiter.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 17",
+            "power": 10,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 17 (siege).",
+            "image": "assets/cards/cortana.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 18",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 18 (range).",
+            "image": "assets/cards/sergeant_johnson.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 19",
+            "power": 3,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 19 (range).",
+            "image": "assets/cards/odst_soldier.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 20",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 20 (melee).",
+            "image": "assets/cards/elite_zealot.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 21",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 21 (siege).",
+            "image": "assets/cards/noble_six.png",
+            "row": "siege"
+        }
+    ],
+    "skyrim_faction": [
+        {
+            "name": "Test Character 22",
+            "power": 14,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 22 (melee).",
+            "image": "assets/cards/dragonborn.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 23",
+            "power": 15,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 23 (siege).",
+            "image": "assets/cards/alduin.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 24",
+            "power": 11,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 24 (range).",
+            "image": "assets/cards/miraak.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 25",
+            "power": 5,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 25 (range).",
+            "image": "assets/cards/serana.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 26",
+            "power": 2,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 26 (melee).",
+            "image": "assets/cards/ulfric_stormcloak.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 27",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 27 (siege).",
+            "image": "assets/cards/greybeard.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 28",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 28 (siege).",
+            "image": "assets/cards/paarthurnax.png",
+            "row": "siege"
+        }
+    ],
+    "real_life_heroes_faction": [
+        {
+            "name": "Test Character 29",
+            "power": 15,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 29 (siege).",
+            "image": "assets/cards/alexander_the_great.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 30",
+            "power": 11,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 30 (range).",
+            "image": "assets/cards/joan_of_arc.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 31",
+            "power": 9,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 31 (melee).",
+            "image": "assets/cards/leonidas.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 32",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 32 (melee).",
+            "image": "assets/cards/william_wallace.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 33",
+            "power": 5,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 33 (melee).",
+            "image": "assets/cards/spartacus.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 34",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 34 (range).",
+            "image": "assets/cards/genghis_khan.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 35",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 35 (siege).",
+            "image": "assets/cards/hannibal_barca.png",
+            "row": "siege"
+        }
+    ],
+    "star_wars_faction": [
+        {
+            "name": "Test Character 36",
+            "power": 13,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 36 (melee).",
+            "image": "assets/cards/darth_vader.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 37",
+            "power": 11,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 37 (melee).",
+            "image": "assets/cards/luke_skywalker.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 38",
+            "power": 15,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 38 (range).",
+            "image": "assets/cards/emperor_palpatine.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 39",
+            "power": 5,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 39 (range).",
+            "image": "assets/cards/boba_fett.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 40",
+            "power": 4,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 40 (siege).",
+            "image": "assets/cards/han_solo.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 41",
+            "power": 5,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 41 (melee).",
+            "image": "assets/cards/chewbacca.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 42",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 42 (siege).",
+            "image": "assets/cards/general_grievous.png",
+            "row": "siege"
+        }
+    ],
+    "lord_of_the_rings_faction": [
+        {
+            "name": "Test Character 43",
+            "power": 15,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 43 (siege).",
+            "image": "assets/cards/sauron.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 44",
+            "power": 14,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 44 (range).",
+            "image": "assets/cards/gandalf.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 45",
+            "power": 12,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 45 (melee).",
+            "image": "assets/cards/balrog.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 46",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 46 (range).",
+            "image": "assets/cards/legolas.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 47",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 47 (melee).",
+            "image": "assets/cards/gimli.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 48",
+            "power": 4,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 48 (siege).",
+            "image": "assets/cards/frodo.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 49",
+            "power": 2,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 49 (melee).",
+            "image": "assets/cards/gollum.png",
+            "row": "melee"
+        }
+    ],
+    "transformers_faction": [
+        {
+            "name": "Test Character 50",
+            "power": 15,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 50 (melee).",
+            "image": "assets/cards/optimus_prime.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 51",
+            "power": 14,
+            "hero": true,
+            "ability": "Medic",
+            "description": "Medic test card 51 (siege).",
+            "image": "assets/cards/megatron.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 52",
+            "power": 11,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 52 (melee).",
+            "image": "assets/cards/sentinel_prime.png",
+            "row": "melee"
+        },
+        {
+            "name": "Test Character 53",
+            "power": 3,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 53 (range).",
+            "image": "assets/cards/bumblebee.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 54",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 54 (range).",
+            "image": "assets/cards/starscream.png",
+            "row": "range"
+        },
+        {
+            "name": "Test Character 55",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 55 (siege).",
+            "image": "assets/cards/soundwave.png",
+            "row": "siege"
+        },
+        {
+            "name": "Test Character 56",
+            "power": 4,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Medic test card 56 (siege).",
+            "image": "assets/cards/ironhide.png",
+            "row": "siege"
+        }
+    ]
+}

@@ -1,0 +1,522 @@
+{
+    "harry_potter_faction": [
+        {
+            "name": "Harry Potter",
+            "power": 11,
+            "hero": true,
+            "ability": "Rally",
+            "description": "The Boy Who Lived, a courageous wizard who united his friends against Voldemort.",
+            "image": "assets/cards/harry_potter.png",
+            "row": "melee"
+        },
+        {
+            "name": "Albus Dumbledore",
+            "power": 14,
+            "hero": true,
+            "ability": false,
+            "description": "Hogwarts headmaster and one of the most accomplished wizards of his age.",
+            "image": "assets/cards/albus_dumbledore.png",
+            "row": "range"
+        },
+        {
+            "name": "Lord Voldemort",
+            "power": 14,
+            "hero": false,
+            "ability": "Dominate",
+            "description": "A feared dark wizard who sought immortality and control over the wizarding world.",
+            "image": "assets/cards/lord_voldemort.png",
+            "row": "siege"
+        },
+        {
+            "name": "Severus Snape",
+            "power": 7,
+            "hero": false,
+            "ability": "Medic",
+            "description": "A gifted potions master and skilled double agent with a complicated allegiance.",
+            "image": "assets/cards/severus_snape.png",
+            "row": "siege"
+        },
+        {
+            "name": "Hermione Granger",
+            "power": 5,
+            "hero": false,
+            "ability": false,
+            "description": "A brilliant witch whose knowledge and quick thinking often save her friends.",
+            "image": "assets/cards/hermione_granger.png",
+            "row": "range"
+        },
+        {
+            "name": "Ron Weasley",
+            "power": 3,
+            "hero": false,
+            "ability": false,
+            "description": "Harry’s loyal best friend, known for his bravery and steadfast support.",
+            "image": "assets/cards/ron_weasley.png",
+            "row": "melee"
+        },
+        {
+            "name": "Bellatrix Lestrange",
+            "power": 6,
+            "hero": false,
+            "ability": "Scorch",
+            "description": "A dangerous Death Eater fiercely devoted to Voldemort.",
+            "image": "assets/cards/bellatrix_lestrange.png",
+            "row": "range"
+        }
+    ],
+    "mythology_faction": [
+        {
+            "name": "Zeus",
+            "power": 15,
+            "hero": true,
+            "ability": "Scorch",
+            "description": "King of the Greek gods, wielding thunderbolts and ruling from Mount Olympus.",
+            "image": "assets/cards/zeus.png",
+            "row": "range"
+        },
+        {
+            "name": "Dragon",
+            "power": 12,
+            "hero": true,
+            "ability": false,
+            "description": "A mighty legendary beast whose wings, claws, and fiery breath inspire terror.",
+            "image": "assets/cards/dragon.png",
+            "row": "siege"
+        },
+        {
+            "name": "Kraken",
+            "power": 12,
+            "hero": false,
+            "ability": "Dominate",
+            "description": "A colossal sea monster said to drag ships into the depths.",
+            "image": "assets/cards/kraken.png",
+            "row": "siege"
+        },
+        {
+            "name": "Medusa",
+            "power": 7,
+            "hero": false,
+            "ability": false,
+            "description": "A fearsome Gorgon whose gaze can turn living beings to stone.",
+            "image": "assets/cards/medusa.png",
+            "row": "range"
+        },
+        {
+            "name": "Minotaur",
+            "power": 6,
+            "hero": false,
+            "ability": false,
+            "description": "A bull-headed monster that stalks the twisting passages of the Labyrinth.",
+            "image": "assets/cards/minotaur.png",
+            "row": "melee"
+        },
+        {
+            "name": "Pixie",
+            "power": 2,
+            "hero": false,
+            "ability": "Rally",
+            "description": "A tiny, mischievous magical being more cunning than its size suggests.",
+            "image": "assets/cards/pixie.png",
+            "row": "range"
+        },
+        {
+            "name": "Unicorn",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "A rare, graceful creature associated with purity, magic, and healing.",
+            "image": "assets/cards/unicorn.png",
+            "row": "melee"
+        }
+    ],
+    "halo_faction": [
+        {
+            "name": "Master Chief",
+            "power": 15,
+            "hero": true,
+            "ability": false,
+            "description": "Spartan supersoldier John-117, humanity’s legendary defender against overwhelming threats.",
+            "image": "assets/cards/master_chief.png",
+            "row": "range"
+        },
+        {
+            "name": "The Arbiter",
+            "power": 13,
+            "hero": true,
+            "ability": "Rally",
+            "description": "Thel Vadam, an elite Sangheili warrior who helped unite former enemies.",
+            "image": "assets/cards/the_arbiter.png",
+            "row": "melee"
+        },
+        {
+            "name": "Cortana",
+            "power": 10,
+            "hero": false,
+            "ability": "Dominate",
+            "description": "A powerful artificial intelligence skilled in strategy, hacking, and battlefield support.",
+            "image": "assets/cards/cortana.png",
+            "row": "siege"
+        },
+        {
+            "name": "Sergeant Johnson",
+            "power": 6,
+            "hero": false,
+            "ability": "Medic",
+            "description": "A battle-hardened Marine whose courage and leadership inspire his troops.",
+            "image": "assets/cards/sergeant_johnson.png",
+            "row": "range"
+        },
+        {
+            "name": "ODST Soldier",
+            "power": 3,
+            "hero": false,
+            "ability": false,
+            "description": "An orbital drop shock trooper trained to deploy into the most dangerous combat zones.",
+            "image": "assets/cards/odst_soldier.png",
+            "row": "range"
+        },
+        {
+            "name": "Elite Zealot",
+            "power": 6,
+            "hero": false,
+            "ability": false,
+            "description": "A high-ranking Sangheili fighter renowned for discipline and deadly combat skill.",
+            "image": "assets/cards/elite_zealot.png",
+            "row": "melee"
+        },
+        {
+            "name": "Noble Six",
+            "power": 7,
+            "hero": false,
+            "ability": "Scorch",
+            "description": "A highly capable Spartan-III whose last stand helped secure humanity’s future.",
+            "image": "assets/cards/noble_six.png",
+            "row": "siege"
+        }
+    ],
+    "skyrim_faction": [
+        {
+            "name": "Dragonborn",
+            "power": 14,
+            "hero": true,
+            "ability": false,
+            "description": "A mortal born with the soul of a dragon and the power to wield the Thu’um.",
+            "image": "assets/cards/dragonborn.png",
+            "row": "melee"
+        },
+        {
+            "name": "Alduin",
+            "power": 15,
+            "hero": true,
+            "ability": "Scorch",
+            "description": "The World-Eater, an ancient dragon foretold to bring about the end of an era.",
+            "image": "assets/cards/alduin.png",
+            "row": "siege"
+        },
+        {
+            "name": "Miraak",
+            "power": 11,
+            "hero": false,
+            "ability": "Dominate",
+            "description": "The first Dragonborn, who wields forbidden knowledge and the Bend Will shout.",
+            "image": "assets/cards/miraak.png",
+            "row": "range"
+        },
+        {
+            "name": "Serana",
+            "power": 5,
+            "hero": false,
+            "ability": "Medic",
+            "description": "A powerful vampire and sorceress tied to an ancient prophecy.",
+            "image": "assets/cards/serana.png",
+            "row": "range"
+        },
+        {
+            "name": "Ulfric Stormcloak",
+            "power": 2,
+            "hero": false,
+            "ability": false,
+            "description": "The Jarl of Windhelm and leader of Skyrim’s Stormcloak rebellion.",
+            "image": "assets/cards/ulfric_stormcloak.png",
+            "row": "melee"
+        },
+        {
+            "name": "Greybeard",
+            "power": 6,
+            "hero": false,
+            "ability": "Rally",
+            "description": "One of the reclusive masters who study and teach the Way of the Voice.",
+            "image": "assets/cards/greybeard.png",
+            "row": "siege"
+        },
+        {
+            "name": "Paarthurnax",
+            "power": 7,
+            "hero": false,
+            "ability": false,
+            "description": "An ancient dragon who teaches wisdom and the power of the Voice.",
+            "image": "assets/cards/paarthurnax.png",
+            "row": "siege"
+        }
+    ],
+    "real_life_heroes_faction": [
+        {
+            "name": "Alexander the Great",
+            "power": 15,
+            "hero": true,
+            "ability": "Rally",
+            "description": "Macedonian king whose campaigns built one of the ancient world’s largest empires.",
+            "image": "assets/cards/alexander_the_great.png",
+            "row": "siege"
+        },
+        {
+            "name": "Joan of Arc",
+            "power": 11,
+            "hero": true,
+            "ability": false,
+            "description": "French military figure whose leadership became a symbol of courage and conviction.",
+            "image": "assets/cards/joan_of_arc.png",
+            "row": "range"
+        },
+        {
+            "name": "Leonidas",
+            "power": 9,
+            "hero": false,
+            "ability": "Scorch",
+            "description": "Spartan king remembered for leading the Greek defence at Thermopylae.",
+            "image": "assets/cards/leonidas.png",
+            "row": "melee"
+        },
+        {
+            "name": "William Wallace",
+            "power": 6,
+            "hero": false,
+            "ability": false,
+            "description": "Scottish commander who fought for independence during the Wars of Scottish Independence.",
+            "image": "assets/cards/william_wallace.png",
+            "row": "melee"
+        },
+        {
+            "name": "Spartacus",
+            "power": 5,
+            "hero": false,
+            "ability": "Medic",
+            "description": "Gladiator who led a major uprising of enslaved people against the Roman Republic.",
+            "image": "assets/cards/spartacus.png",
+            "row": "melee"
+        },
+        {
+            "name": "Genghis Khan",
+            "power": 7,
+            "hero": false,
+            "ability": "Dominate",
+            "description": "Founder of the Mongol Empire, famed for cavalry tactics and sweeping conquests.",
+            "image": "assets/cards/genghis_khan.png",
+            "row": "range"
+        },
+        {
+            "name": "Hannibal Barca",
+            "power": 7,
+            "hero": false,
+            "ability": false,
+            "description": "Carthaginian general celebrated for bold tactics, including crossing the Alps.",
+            "image": "assets/cards/hannibal_barca.png",
+            "row": "siege"
+        }
+    ],
+    "star_wars_faction": [
+        {
+            "name": "Darth Vader",
+            "power": 13,
+            "hero": true,
+            "ability": "Scorch",
+            "description": "A formidable Sith Lord whose command of the Force strikes fear across the galaxy.",
+            "image": "assets/cards/darth_vader.png",
+            "row": "melee"
+        },
+        {
+            "name": "Luke Skywalker",
+            "power": 11,
+            "hero": true,
+            "ability": false,
+            "description": "A Jedi hero who helped defeat the Empire and restore hope to the galaxy.",
+            "image": "assets/cards/luke_skywalker.png",
+            "row": "melee"
+        },
+        {
+            "name": "Emperor Palpatine",
+            "power": 15,
+            "hero": false,
+            "ability": "Dominate",
+            "description": "A cunning Sith mastermind who manipulated the Republic into becoming his Empire.",
+            "image": "assets/cards/emperor_palpatine.png",
+            "row": "range"
+        },
+        {
+            "name": "Boba Fett",
+            "power": 5,
+            "hero": false,
+            "ability": false,
+            "description": "An infamous bounty hunter known for his armour, tracking skills, and deadly precision.",
+            "image": "assets/cards/boba_fett.png",
+            "row": "range"
+        },
+        {
+            "name": "Han Solo",
+            "power": 4,
+            "hero": false,
+            "ability": "Medic",
+            "description": "A daring smuggler and pilot who became a key hero of the Rebel Alliance.",
+            "image": "assets/cards/han_solo.png",
+            "row": "siege"
+        },
+        {
+            "name": "Chewbacca",
+            "power": 5,
+            "hero": false,
+            "ability": "Rally",
+            "description": "A powerful Wookiee warrior and fiercely loyal copilot to Han Solo.",
+            "image": "assets/cards/chewbacca.png",
+            "row": "melee"
+        },
+        {
+            "name": "General Grievous",
+            "power": 7,
+            "hero": false,
+            "ability": false,
+            "description": "A cyborg general who collects lightsabers from fallen Jedi opponents.",
+            "image": "assets/cards/general_grievous.png",
+            "row": "siege"
+        }
+    ],
+    "lord_of_the_rings_faction": [
+        {
+            "name": "Sauron",
+            "power": 15,
+            "hero": true,
+            "ability": "Dominate",
+            "description": "The Dark Lord who forged the One Ring to bend Middle-earth to his will.",
+            "image": "assets/cards/sauron.png",
+            "row": "siege"
+        },
+        {
+            "name": "Gandalf",
+            "power": 14,
+            "hero": true,
+            "ability": false,
+            "description": "A wise wizard who guides the Free Peoples in their struggle against darkness.",
+            "image": "assets/cards/gandalf.png",
+            "row": "range"
+        },
+        {
+            "name": "Balrog",
+            "power": 12,
+            "hero": false,
+            "ability": "Scorch",
+            "description": "An ancient demon of shadow and flame, deadly even to great warriors.",
+            "image": "assets/cards/balrog.png",
+            "row": "melee"
+        },
+        {
+            "name": "Legolas",
+            "power": 7,
+            "hero": false,
+            "ability": "Rally",
+            "description": "An Elven archer whose speed, keen sight, and skill aid the Fellowship.",
+            "image": "assets/cards/legolas.png",
+            "row": "range"
+        },
+        {
+            "name": "Gimli",
+            "power": 6,
+            "hero": false,
+            "ability": false,
+            "description": "A resolute Dwarven warrior who fights fiercely beside his companions.",
+            "image": "assets/cards/gimli.png",
+            "row": "melee"
+        },
+        {
+            "name": "Frodo",
+            "power": 4,
+            "hero": false,
+            "ability": "Medic",
+            "description": "The hobbit entrusted with carrying the One Ring toward Mount Doom.",
+            "image": "assets/cards/frodo.png",
+            "row": "siege"
+        },
+        {
+            "name": "Gollum",
+            "power": 2,
+            "hero": false,
+            "ability": false,
+            "description": "A secretive creature consumed by his obsession with the One Ring.",
+            "image": "assets/cards/gollum.png",
+            "row": "melee"
+        }
+    ],
+    "transformers_faction": [
+        {
+            "name": "Optimus Prime",
+            "power": 15,
+            "hero": true,
+            "ability": "Rally",
+            "description": "Noble Autobot leader who fights to protect freedom and his allies.",
+            "image": "assets/cards/optimus_prime.png",
+            "row": "melee"
+        },
+        {
+            "name": "Megatron",
+            "power": 14,
+            "hero": true,
+            "ability": false,
+            "description": "Ruthless Decepticon leader driven by conquest and overwhelming firepower.",
+            "image": "assets/cards/megatron.png",
+            "row": "siege"
+        },
+        {
+            "name": "Sentinel Prime",
+            "power": 11,
+            "hero": false,
+            "ability": "Scorch",
+            "description": "A powerful former Autobot leader whose ambition makes him a dangerous rival.",
+            "image": "assets/cards/sentinel_prime.png",
+            "row": "melee"
+        },
+        {
+            "name": "Bumblebee",
+            "power": 3,
+            "hero": false,
+            "ability": false,
+            "description": "An agile Autobot scout known for courage, speed, and loyalty.",
+            "image": "assets/cards/bumblebee.png",
+            "row": "range"
+        },
+        {
+            "name": "Starscream",
+            "power": 7,
+            "hero": false,
+            "ability": false,
+            "description": "A scheming Decepticon aerial commander eager to seize power.",
+            "image": "assets/cards/starscream.png",
+            "row": "range"
+        },
+        {
+            "name": "Soundwave",
+            "power": 6,
+            "hero": false,
+            "ability": "Dominate",
+            "description": "A Decepticon communications specialist skilled at surveillance and intelligence.",
+            "image": "assets/cards/soundwave.png",
+            "row": "siege"
+        },
+        {
+            "name": "Ironhide",
+            "power": 4,
+            "hero": false,
+            "ability": "Medic",
+            "description": "A tough Autobot weapons specialist who stands firm beside his teammates.",
+            "image": "assets/cards/ironhide.png",
+            "row": "siege"
+        }
+    ]
+}
